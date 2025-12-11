@@ -1,0 +1,42 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "PlatformIO Build",
+            "type": "shell",
+            "command": "${workspaceFolder}/.venv/Scripts/pio",
+            "args": ["run"],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always"
+            }
+        },
+        {
+            "label": "PlatformIO Upload",
+            "type": "shell",
+            "command": "${workspaceFolder}/.venv/Scripts/pio",
+            "args": ["run", "-t", "upload"],
+            "group": {
+                "kind": "build"
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always"
+            }
+        },
+        {
+            "label": "PlatformIO Monitor",
+            "type": "shell",
+            "command": "${workspaceFolder}/.venv/Scripts/pio",
+            "args": ["device", "monitor", "--port", "COM3"],
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always"
+            }
+        }
+    ]
+}
